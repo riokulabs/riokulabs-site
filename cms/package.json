@@ -30,23 +30,23 @@
     "test:drafts": "tsx scripts/test-drafts.ts"
   },
   "dependencies": {
-    "@strapi/database": "5.58.0",
-    "@strapi/plugin-cloud": "5.58.0",
-    "@strapi/plugin-users-permissions": "5.58.0",
-    "@strapi/strapi": "5.58.0",
-    "better-sqlite3": "13.0.3",
+    "@strapi/database": "5.64.0",
+    "@strapi/plugin-cloud": "5.64.0",
+    "@strapi/plugin-users-permissions": "5.64.0",
+    "@strapi/strapi": "5.64.0",
+    "better-sqlite3": "13.2.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.30.3",
-    "styled-components": "^6.0.0"
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.7",
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "tsx": "^4.23.15",
     "typescript": "^5",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=20.0.0 <=26.x.x",
